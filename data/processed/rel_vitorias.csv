@@ -1,0 +1,677 @@
+matchId,ano,fase,tipoFase,siglaVencedor,siglaPerdedor,placar,formaVitoria
+1096,1930,Group 1,Fase de Grupos,FRA,MEX,4x1,Tempo Normal
+1090,1930,Group 4,Fase de Grupos,USA,BEL,3x0,Tempo Normal
+1093,1930,Group 2,Fase de Grupos,YUG,BRA,2x1,Tempo Normal
+1098,1930,Group 3,Fase de Grupos,ROU,PER,3x1,Tempo Normal
+1085,1930,Group 1,Fase de Grupos,ARG,FRA,1x0,Tempo Normal
+1095,1930,Group 1,Fase de Grupos,CHI,MEX,3x0,Tempo Normal
+1092,1930,Group 2,Fase de Grupos,YUG,BOL,4x0,Tempo Normal
+1097,1930,Group 4,Fase de Grupos,USA,PAR,3x0,Tempo Normal
+1099,1930,Group 3,Fase de Grupos,URU,PER,1x0,Tempo Normal
+1094,1930,Group 1,Fase de Grupos,CHI,FRA,1x0,Tempo Normal
+1086,1930,Group 1,Fase de Grupos,ARG,MEX,6x3,Tempo Normal
+1091,1930,Group 2,Fase de Grupos,BRA,BOL,4x0,Tempo Normal
+1089,1930,Group 4,Fase de Grupos,PAR,BEL,1x0,Tempo Normal
+1100,1930,Group 3,Fase de Grupos,URU,ROU,4x0,Tempo Normal
+1084,1930,Group 1,Fase de Grupos,ARG,CHI,3x1,Tempo Normal
+1088,1930,Semi-finals,Mata-mata,ARG,USA,6x1,Tempo Normal
+1101,1930,Semi-finals,Mata-mata,URU,YUG,6x1,Tempo Normal
+1087,1930,Final,Mata-mata,URU,ARG,4x2,Tempo Normal
+1104,1934,Preliminary round,Fase de Grupos,AUT,FRA,3x2,Prorrogação
+1119,1934,Preliminary round,Fase de Grupos,HUN,EGY,4x2,Tempo Normal
+1133,1934,Preliminary round,Fase de Grupos,SUI,NED,3x2,Tempo Normal
+1102,1934,Preliminary round,Fase de Grupos,SWE,ARG,3x2,Tempo Normal
+1108,1934,Preliminary round,Fase de Grupos,GER,BEL,5x2,Tempo Normal
+1111,1934,Preliminary round,Fase de Grupos,ESP,BRA,3x1,Tempo Normal
+1135,1934,Preliminary round,Fase de Grupos,ITA,USA,7x1,Tempo Normal
+1141,1934,Preliminary round,Fase de Grupos,TCH,ROU,2x1,Tempo Normal
+1143,1934,Quarter-finals,Mata-mata,TCH,SUI,3x2,Tempo Normal
+1129,1934,Quarter-finals,Mata-mata,GER,SWE,2x1,Tempo Normal
+1106,1934,Quarter-finals,Mata-mata,AUT,HUN,2x1,Tempo Normal
+1123,1934,Quarter-finals,Mata-mata,ITA,ESP,1x0,Tempo Normal
+1107,1934,Semi-finals,Mata-mata,ITA,AUT,1x0,Tempo Normal
+1130,1934,Semi-finals,Mata-mata,TCH,GER,3x1,Tempo Normal
+1105,1934,Match for third place,Mata-mata,GER,AUT,3x2,Tempo Normal
+1134,1934,Final,Mata-mata,ITA,TCH,2x1,Prorrogação
+1173,1938,First round,Fase de Grupos,HUN,INH,6x0,Tempo Normal
+1146,1938,First round,Fase de Grupos,FRA,BEL,3x1,Tempo Normal
+1179,1938,First round,Fase de Grupos,ITA,NOR,2x1,Prorrogação
+1150,1938,First round,Fase de Grupos,BRA,POL,6x5,Prorrogação
+1172,1938,First round,Fase de Grupos,TCH,NED,3x0,Prorrogação
+1157,1938,First round,Fase de Grupos,CUB,ROU,2x1,Tempo Normal
+1166,1938,First round,Fase de Grupos,SUI,GER,4x2,Tempo Normal
+1175,1938,Quarter-finals,Mata-mata,HUN,SUI,2x0,Tempo Normal
+1158,1938,Quarter-finals,Mata-mata,SWE,CUB,8x0,Tempo Normal
+1164,1938,Quarter-finals,Mata-mata,ITA,FRA,3x1,Tempo Normal
+1153,1938,Quarter-finals,Mata-mata,BRA,TCH,2x1,Tempo Normal
+1176,1938,Semi-finals,Mata-mata,HUN,SWE,5x1,Tempo Normal
+1149,1938,Semi-finals,Mata-mata,ITA,BRA,2x1,Tempo Normal
+1151,1938,Match for third place,Mata-mata,BRA,SWE,4x2,Tempo Normal
+1174,1938,Final,Mata-mata,ITA,HUN,4x2,Tempo Normal
+1187,1950,Group 1,Fase de Grupos,BRA,MEX,4x0,Tempo Normal
+1192,1950,Group 2,Fase de Grupos,ENG,CHI,2x0,Tempo Normal
+1208,1950,Group 2,Fase de Grupos,ESP,USA,3x1,Tempo Normal
+1219,1950,Group 3,Fase de Grupos,SWE,ITA,3x2,Tempo Normal
+1230,1950,Group 1,Fase de Grupos,YUG,SUI,3x0,Tempo Normal
+1225,1950,Group 1,Fase de Grupos,YUG,MEX,4x1,Tempo Normal
+1193,1950,Group 2,Fase de Grupos,ESP,CHI,2x0,Tempo Normal
+1202,1950,Group 2,Fase de Grupos,USA,ENG,1x0,Tempo Normal
+1191,1950,Group 1,Fase de Grupos,BRA,YUG,2x0,Tempo Normal
+1199,1950,Group 2,Fase de Grupos,ESP,ENG,1x0,Tempo Normal
+1218,1950,Group 3,Fase de Grupos,ITA,PAR,2x0,Tempo Normal
+1185,1950,Group 4,Fase de Grupos,URU,BOL,8x0,Tempo Normal
+1222,1950,Group 1,Fase de Grupos,SUI,MEX,2x1,Tempo Normal
+1194,1950,Group 2,Fase de Grupos,CHI,USA,5x2,Tempo Normal
+1189,1950,Group 6,Fase de Grupos,BRA,SWE,7x1,Tempo Normal
+1186,1950,Group 6,Fase de Grupos,BRA,ESP,6x1,Tempo Normal
+1231,1950,Group 6,Fase de Grupos,URU,SWE,3x2,Tempo Normal
+1206,1950,Group 6,Fase de Grupos,SWE,ESP,3x1,Tempo Normal
+1190,1950,Group 6,Fase de Grupos,URU,BRA,2x1,Tempo Normal
+1315,1954,Group 3,Fase de Grupos,URU,TCH,2x0,Tempo Normal
+1236,1954,Group 3,Fase de Grupos,AUT,SCO,1x0,Tempo Normal
+1249,1954,Group 1,Fase de Grupos,BRA,MEX,5x0,Tempo Normal
+1276,1954,Group 1,Fase de Grupos,YUG,FRA,1x0,Tempo Normal
+1283,1954,Group 2,Fase de Grupos,FRG,TUR,4x1,Tempo Normal
+1294,1954,Group 2,Fase de Grupos,HUN,KOR,9x0,Tempo Normal
+1300,1954,Group 4,Fase de Grupos,SUI,ITA,2x1,Tempo Normal
+1313,1954,Group 3,Fase de Grupos,URU,SCO,7x0,Tempo Normal
+1238,1954,Group 3,Fase de Grupos,AUT,TCH,5x0,Tempo Normal
+1275,1954,Group 1,Fase de Grupos,FRA,MEX,3x2,Tempo Normal
+1277,1954,Group 2,Fase de Grupos,HUN,FRG,8x3,Tempo Normal
+1304,1954,Group 2,Fase de Grupos,TUR,KOR,7x0,Tempo Normal
+1263,1954,Group 4,Fase de Grupos,ENG,SUI,2x0,Tempo Normal
+1243,1954,Group 4,Fase de Grupos,ITA,BEL,4x1,Tempo Normal
+1284,1954,Group 2,Fase de Grupos,FRG,TUR,7x2,Tempo Normal
+1301,1954,Group 4,Fase de Grupos,SUI,ITA,4x1,Tempo Normal
+1264,1954,Quarter-finals,Mata-mata,URU,ENG,4x2,Tempo Normal
+1237,1954,Quarter-finals,Mata-mata,AUT,SUI,7x5,Tempo Normal
+1285,1954,Quarter-finals,Mata-mata,FRG,YUG,2x0,Tempo Normal
+1248,1954,Quarter-finals,Mata-mata,HUN,BRA,4x2,Tempo Normal
+1233,1954,Semi-finals,Mata-mata,FRG,AUT,6x1,Tempo Normal
+1295,1954,Semi-finals,Mata-mata,HUN,URU,4x2,Prorrogação
+1239,1954,Match for third place,Mata-mata,AUT,URU,3x1,Tempo Normal
+1278,1954,Final,Mata-mata,FRG,HUN,3x2,Tempo Normal
+1415,1958,Group 3,Fase de Grupos,SWE,MEX,3x0,Tempo Normal
+1323,1958,Group 1,Fase de Grupos,FRG,ARG,3x1,Tempo Normal
+1386,1958,Group 2,Fase de Grupos,FRA,PAR,7x3,Tempo Normal
+1326,1958,Group 4,Fase de Grupos,BRA,AUT,3x0,Tempo Normal
+1421,1958,Group 1,Fase de Grupos,NIR,TCH,1x0,Tempo Normal
+1423,1958,Group 2,Fase de Grupos,PAR,SCO,3x2,Tempo Normal
+1388,1958,Group 2,Fase de Grupos,YUG,FRA,3x2,Tempo Normal
+1332,1958,Group 4,Fase de Grupos,URS,AUT,2x0,Tempo Normal
+1324,1958,Group 1,Fase de Grupos,ARG,NIR,3x1,Tempo Normal
+1406,1958,Group 3,Fase de Grupos,SWE,HUN,2x1,Tempo Normal
+1344,1958,Group 4,Fase de Grupos,BRA,URS,2x0,Tempo Normal
+1403,1958,Group 3,Fase de Grupos,HUN,MEX,4x0,Tempo Normal
+1387,1958,Group 2,Fase de Grupos,FRA,SCO,2x1,Tempo Normal
+1325,1958,Group 1,Fase de Grupos,TCH,ARG,6x1,Tempo Normal
+1373,1958,Group 4,Fase de Grupos,URS,ENG,1x0,Tempo Normal
+1422,1958,Group 1,Fase de Grupos,NIR,TCH,2x1,Prorrogação
+1408,1958,Group 3,Fase de Grupos,WAL,HUN,2x1,Tempo Normal
+1345,1958,Quarter-finals,Mata-mata,BRA,WAL,1x0,Tempo Normal
+1392,1958,Quarter-finals,Mata-mata,FRG,YUG,1x0,Tempo Normal
+1437,1958,Quarter-finals,Mata-mata,SWE,URS,2x0,Tempo Normal
+1385,1958,Quarter-finals,Mata-mata,FRA,NIR,4x0,Tempo Normal
+1390,1958,Semi-finals,Mata-mata,SWE,FRG,3x1,Tempo Normal
+1340,1958,Semi-finals,Mata-mata,BRA,FRA,5x2,Tempo Normal
+1382,1958,Match for third place,Mata-mata,FRA,FRG,6x3,Tempo Normal
+1343,1958,Final,Mata-mata,BRA,SWE,5x2,Tempo Normal
+1479,1962,Group 1,Fase de Grupos,URU,COL,2x1,Tempo Normal
+1461,1962,Group 3,Fase de Grupos,BRA,MEX,2x0,Tempo Normal
+1447,1962,Group 4,Fase de Grupos,ARG,BUL,1x0,Tempo Normal
+1473,1962,Group 2,Fase de Grupos,CHI,SUI,3x1,Tempo Normal
+1563,1962,Group 1,Fase de Grupos,URS,YUG,2x0,Tempo Normal
+1498,1962,Group 3,Fase de Grupos,TCH,ESP,1x0,Tempo Normal
+1490,1962,Group 4,Fase de Grupos,HUN,ENG,2x1,Tempo Normal
+1564,1962,Group 1,Fase de Grupos,YUG,URU,3x1,Tempo Normal
+1450,1962,Group 4,Fase de Grupos,ENG,ARG,3x1,Tempo Normal
+1472,1962,Group 2,Fase de Grupos,CHI,ITA,2x0,Tempo Normal
+1497,1962,Group 3,Fase de Grupos,ESP,MEX,1x0,Tempo Normal
+1470,1962,Group 4,Fase de Grupos,HUN,BUL,6x1,Tempo Normal
+1510,1962,Group 2,Fase de Grupos,FRG,SUI,2x1,Tempo Normal
+1562,1962,Group 1,Fase de Grupos,URS,URU,2x1,Tempo Normal
+1460,1962,Group 3,Fase de Grupos,BRA,ESP,2x1,Tempo Normal
+1471,1962,Group 2,Fase de Grupos,FRG,CHI,2x0,Tempo Normal
+1480,1962,Group 1,Fase de Grupos,YUG,COL,5x0,Tempo Normal
+1544,1962,Group 3,Fase de Grupos,MEX,TCH,3x1,Tempo Normal
+1532,1962,Group 2,Fase de Grupos,ITA,SUI,3x0,Tempo Normal
+1474,1962,Quarter-finals,Mata-mata,CHI,URS,2x1,Tempo Normal
+1459,1962,Quarter-finals,Mata-mata,BRA,ENG,3x1,Tempo Normal
+1525,1962,Quarter-finals,Mata-mata,TCH,HUN,1x0,Tempo Normal
+1511,1962,Quarter-finals,Mata-mata,YUG,FRG,1x0,Tempo Normal
+1559,1962,Semi-finals,Mata-mata,TCH,YUG,3x1,Tempo Normal
+1458,1962,Semi-finals,Mata-mata,BRA,CHI,4x2,Tempo Normal
+1475,1962,Match for third place,Mata-mata,CHI,YUG,1x0,Tempo Normal
+1463,1962,Final,Mata-mata,BRA,TCH,3x1,Tempo Normal
+1656,1966,Group 2,Fase de Grupos,FRG,SUI,5x0,Tempo Normal
+1596,1966,Group 3,Fase de Grupos,BRA,BUL,2x0,Tempo Normal
+1710,1966,Group 4,Fase de Grupos,URS,PRK,3x0,Tempo Normal
+1675,1966,Group 3,Fase de Grupos,POR,HUN,3x1,Tempo Normal
+1578,1966,Group 2,Fase de Grupos,ARG,ESP,2x1,Tempo Normal
+1608,1966,Group 4,Fase de Grupos,ITA,CHI,2x0,Tempo Normal
+1653,1966,Group 1,Fase de Grupos,URU,FRA,2x1,Tempo Normal
+1641,1966,Group 2,Fase de Grupos,ESP,SUI,2x1,Tempo Normal
+1597,1966,Group 3,Fase de Grupos,HUN,BRA,3x1,Tempo Normal
+1602,1966,Group 3,Fase de Grupos,POR,BUL,3x0,Tempo Normal
+1682,1966,Group 4,Fase de Grupos,URS,ITA,1x0,Tempo Normal
+1634,1966,Group 1,Fase de Grupos,ENG,MEX,2x0,Tempo Normal
+1582,1966,Group 2,Fase de Grupos,ARG,SUI,2x0,Tempo Normal
+1598,1966,Group 3,Fase de Grupos,POR,BRA,3x1,Tempo Normal
+1679,1966,Group 4,Fase de Grupos,PRK,ITA,1x0,Tempo Normal
+1632,1966,Group 1,Fase de Grupos,ENG,FRA,2x0,Tempo Normal
+1599,1966,Group 3,Fase de Grupos,HUN,BUL,3x1,Tempo Normal
+1637,1966,Group 2,Fase de Grupos,FRG,ESP,2x1,Tempo Normal
+1610,1966,Group 4,Fase de Grupos,URS,CHI,2x1,Tempo Normal
+1577,1966,Quarter-finals,Mata-mata,ENG,ARG,1x0,Tempo Normal
+1660,1966,Quarter-finals,Mata-mata,FRG,URU,4x0,Tempo Normal
+1676,1966,Quarter-finals,Mata-mata,URS,HUN,2x1,Tempo Normal
+1702,1966,Quarter-finals,Mata-mata,POR,PRK,5x3,Tempo Normal
+1659,1966,Semi-finals,Mata-mata,FRG,URS,2x1,Tempo Normal
+1635,1966,Semi-finals,Mata-mata,ENG,POR,2x1,Tempo Normal
+1709,1966,Match for third place,Mata-mata,POR,URS,2x1,Tempo Normal
+1633,1966,Final,Mata-mata,ENG,FRG,4x2,Prorrogação
+1881,1970,Group 2,Fase de Grupos,URU,ISR,2x0,Tempo Normal
+1780,1970,Group 4,Fase de Grupos,PER,BUL,3x2,Tempo Normal
+1812,1970,Group 3,Fase de Grupos,ENG,ROU,1x0,Tempo Normal
+1883,1970,Group 2,Fase de Grupos,ITA,SWE,1x0,Tempo Normal
+1839,1970,Group 4,Fase de Grupos,FRG,MAR,2x1,Tempo Normal
+1770,1970,Group 3,Fase de Grupos,BRA,TCH,4x1,Tempo Normal
+1747,1970,Group 1,Fase de Grupos,BEL,SLV,3x0,Tempo Normal
+1893,1970,Group 4,Fase de Grupos,PER,MAR,3x0,Tempo Normal
+1919,1970,Group 3,Fase de Grupos,ROU,TCH,2x1,Tempo Normal
+1753,1970,Group 1,Fase de Grupos,URS,BEL,4x1,Tempo Normal
+1774,1970,Group 4,Fase de Grupos,FRG,BUL,5x2,Tempo Normal
+1764,1970,Group 3,Fase de Grupos,BRA,ENG,1x0,Tempo Normal
+1820,1970,Group 1,Fase de Grupos,MEX,SLV,4x0,Tempo Normal
+1922,1970,Group 2,Fase de Grupos,SWE,URU,1x0,Tempo Normal
+1840,1970,Group 4,Fase de Grupos,FRG,PER,3x1,Tempo Normal
+1769,1970,Group 3,Fase de Grupos,BRA,ROU,3x2,Tempo Normal
+1823,1970,Group 1,Fase de Grupos,URS,SLV,2x0,Tempo Normal
+1813,1970,Group 3,Fase de Grupos,ENG,TCH,1x0,Tempo Normal
+1752,1970,Group 1,Fase de Grupos,MEX,BEL,1x0,Tempo Normal
+1882,1970,Quarter-finals,Mata-mata,ITA,MEX,4x1,Tempo Normal
+1811,1970,Quarter-finals,Mata-mata,FRG,ENG,3x2,Prorrogação
+1768,1970,Quarter-finals,Mata-mata,BRA,PER,4x2,Tempo Normal
+1925,1970,Quarter-finals,Mata-mata,URU,URS,1x0,Prorrogação
+1771,1970,Semi-finals,Mata-mata,BRA,URU,3x1,Tempo Normal
+1838,1970,Semi-finals,Mata-mata,ITA,FRG,4x3,Prorrogação
+1843,1970,Match for third place,Mata-mata,FRG,URU,1x0,Tempo Normal
+1765,1970,Final,Mata-mata,BRA,ITA,4x1,Tempo Normal
+2003,1974,Group 1,Fase de Grupos,FRG,CHI,1x0,Tempo Normal
+1955,1974,Group 1,Fase de Grupos,GDR,AUS,2x0,Tempo Normal
+2176,1974,Group 2,Fase de Grupos,SCO,ZAI,2x0,Tempo Normal
+2098,1974,Group 3,Fase de Grupos,NED,URU,2x0,Tempo Normal
+2083,1974,Group 4,Fase de Grupos,ITA,HAI,3x1,Tempo Normal
+1952,1974,Group 4,Fase de Grupos,POL,ARG,3x2,Tempo Normal
+1954,1974,Group 1,Fase de Grupos,FRG,AUS,3x0,Tempo Normal
+2186,1974,Group 2,Fase de Grupos,YUG,ZAI,9x0,Tempo Normal
+2085,1974,Group 4,Fase de Grupos,POL,HAI,7x0,Tempo Normal
+1987,1974,Group 2,Fase de Grupos,BRA,ZAI,3x0,Tempo Normal
+2062,1974,Group 1,Fase de Grupos,GDR,FRG,1x0,Tempo Normal
+1990,1974,Group 3,Fase de Grupos,NED,BUL,4x1,Tempo Normal
+1947,1974,Group 4,Fase de Grupos,ARG,HAI,4x1,Tempo Normal
+2181,1974,Group 3,Fase de Grupos,SWE,URU,3x0,Tempo Normal
+2129,1974,Group 4,Fase de Grupos,POL,ITA,2x1,Tempo Normal
+2066,1974,Group B,Fase de Grupos,FRG,YUG,2x0,Tempo Normal
+1982,1974,Group A,Fase de Grupos,BRA,GDR,1x0,Tempo Normal
+1948,1974,Group A,Fase de Grupos,NED,ARG,4x0,Tempo Normal
+2167,1974,Group B,Fase de Grupos,POL,SWE,1x0,Tempo Normal
+1945,1974,Group A,Fase de Grupos,BRA,ARG,2x1,Tempo Normal
+2170,1974,Group B,Fase de Grupos,POL,YUG,2x1,Tempo Normal
+2067,1974,Group A,Fase de Grupos,NED,GDR,2x0,Tempo Normal
+2065,1974,Group B,Fase de Grupos,FRG,SWE,4x2,Tempo Normal
+2064,1974,Group B,Fase de Grupos,FRG,POL,1x0,Tempo Normal
+1983,1974,Group A,Fase de Grupos,NED,BRA,2x0,Tempo Normal
+2182,1974,Group B,Fase de Grupos,SWE,YUG,2x1,Tempo Normal
+1984,1974,Match for third place,Mata-mata,POL,BRA,1x0,Tempo Normal
+2063,1974,Final,Mata-mata,FRG,NED,2x1,Tempo Normal
+2347,1978,Group 1,Fase de Grupos,ITA,FRA,2x1,Tempo Normal
+2433,1978,Group 2,Fase de Grupos,TUN,MEX,3x1,Tempo Normal
+2199,1978,Group 1,Fase de Grupos,ARG,HUN,2x1,Tempo Normal
+2216,1978,Group 3,Fase de Grupos,AUT,ESP,2x1,Tempo Normal
+2451,1978,Group 4,Fase de Grupos,PER,SCO,3x1,Tempo Normal
+2388,1978,Group 4,Fase de Grupos,NED,IRN,3x0,Tempo Normal
+2396,1978,Group 1,Fase de Grupos,ITA,HUN,3x1,Tempo Normal
+2454,1978,Group 2,Fase de Grupos,POL,TUN,1x0,Tempo Normal
+2350,1978,Group 2,Fase de Grupos,FRG,MEX,6x0,Tempo Normal
+2197,1978,Group 1,Fase de Grupos,ARG,FRA,2x1,Tempo Normal
+2224,1978,Group 3,Fase de Grupos,AUT,SWE,1x0,Tempo Normal
+2344,1978,Group 1,Fase de Grupos,FRA,HUN,3x1,Tempo Normal
+2431,1978,Group 2,Fase de Grupos,POL,MEX,3x1,Tempo Normal
+2200,1978,Group 1,Fase de Grupos,ITA,ARG,1x0,Tempo Normal
+2215,1978,Group 3,Fase de Grupos,BRA,AUT,1x0,Tempo Normal
+2337,1978,Group 3,Fase de Grupos,ESP,SWE,1x0,Tempo Normal
+2405,1978,Group 4,Fase de Grupos,PER,IRN,4x1,Tempo Normal
+2395,1978,Group 4,Fase de Grupos,SCO,NED,3x2,Tempo Normal
+2220,1978,Group A,Fase de Grupos,NED,AUT,5x1,Tempo Normal
+2251,1978,Group B,Fase de Grupos,BRA,PER,3x0,Tempo Normal
+2202,1978,Group B,Fase de Grupos,ARG,POL,2x0,Tempo Normal
+2450,1978,Group B,Fase de Grupos,POL,PER,1x0,Tempo Normal
+2221,1978,Group A,Fase de Grupos,ITA,AUT,1x0,Tempo Normal
+2391,1978,Group A,Fase de Grupos,NED,ITA,2x1,Tempo Normal
+2217,1978,Group A,Fase de Grupos,AUT,FRG,3x2,Tempo Normal
+2252,1978,Group B,Fase de Grupos,BRA,POL,3x1,Tempo Normal
+2201,1978,Group B,Fase de Grupos,ARG,PER,6x0,Tempo Normal
+2247,1978,Match for third place,Mata-mata,BRA,ITA,2x1,Tempo Normal
+2198,1978,Final,Mata-mata,ARG,NED,3x1,Prorrogação
+749,1982,Group 3,Fase de Grupos,BEL,ARG,1x0,Tempo Normal
+791,1982,Group 6,Fase de Grupos,BRA,URS,2x1,Tempo Normal
+896,1982,Group 3,Fase de Grupos,HUN,SLV,10x1,Tempo Normal
+1051,1982,Group 6,Fase de Grupos,SCO,NZL,5x2,Tempo Normal
+741,1982,Group 2,Fase de Grupos,ALG,FRG,2x1,Tempo Normal
+878,1982,Group 4,Fase de Grupos,ENG,FRA,3x1,Tempo Normal
+764,1982,Group 2,Fase de Grupos,AUT,CHI,1x0,Tempo Normal
+752,1982,Group 3,Fase de Grupos,ARG,HUN,4x1,Tempo Normal
+790,1982,Group 6,Fase de Grupos,BRA,SCO,4x1,Tempo Normal
+774,1982,Group 3,Fase de Grupos,BEL,SLV,1x0,Tempo Normal
+1054,1982,Group 6,Fase de Grupos,URS,NZL,3x0,Tempo Normal
+813,1982,Group 2,Fase de Grupos,FRG,CHI,4x1,Tempo Normal
+889,1982,Group 4,Fase de Grupos,ENG,TCH,2x0,Tempo Normal
+903,1982,Group 5,Fase de Grupos,ESP,YUG,2x1,Tempo Normal
+739,1982,Group 2,Fase de Grupos,AUT,ALG,2x0,Tempo Normal
+919,1982,Group 4,Fase de Grupos,FRA,KUW,4x1,Tempo Normal
+1055,1982,Group 1,Fase de Grupos,POL,PER,5x1,Tempo Normal
+751,1982,Group 3,Fase de Grupos,ARG,SLV,2x0,Tempo Normal
+789,1982,Group 6,Fase de Grupos,BRA,NZL,4x0,Tempo Normal
+740,1982,Group 2,Fase de Grupos,ALG,CHI,3x2,Tempo Normal
+962,1982,Group 5,Fase de Grupos,YUG,HON,1x0,Tempo Normal
+770,1982,Group 2,Fase de Grupos,FRG,AUT,1x0,Tempo Normal
+882,1982,Group 4,Fase de Grupos,ENG,KUW,1x0,Tempo Normal
+902,1982,Group 5,Fase de Grupos,NIR,ESP,1x0,Tempo Normal
+767,1982,Group 4,Fase de Grupos,FRA,AUT,1x0,Tempo Normal
+782,1982,Group 1,Fase de Grupos,POL,BEL,3x0,Tempo Normal
+753,1982,Group 3,Fase de Grupos,ITA,ARG,2x1,Tempo Normal
+783,1982,Group 1,Fase de Grupos,URS,BEL,1x0,Tempo Normal
+750,1982,Group 3,Fase de Grupos,BRA,ARG,3x1,Tempo Normal
+900,1982,Group 2,Fase de Grupos,FRG,ESP,2x1,Tempo Normal
+920,1982,Group 4,Fase de Grupos,FRA,NIR,4x1,Tempo Normal
+788,1982,Group 3,Fase de Grupos,ITA,BRA,3x2,Tempo Normal
+996,1982,Semi-finals,Mata-mata,ITA,POL,2x0,Tempo Normal
+914,1982,Semi-finals,Mata-mata,FRG,FRA,3x3,Pênaltis (5-4)
+921,1982,Match for third place,Mata-mata,POL,FRA,3x2,Tempo Normal
+923,1982,Final,Mata-mata,ITA,FRG,3x1,Tempo Normal
+468,1986,Group C,Fase de Grupos,FRA,CAN,1x0,Tempo Normal
+439,1986,Group D,Fase de Grupos,BRA,ESP,1x0,Tempo Normal
+610,1986,Group C,Fase de Grupos,URS,HUN,6x0,Tempo Normal
+395,1986,Group A,Fase de Grupos,ARG,KOR,3x1,Tempo Normal
+428,1986,Group B,Fase de Grupos,MEX,BEL,2x1,Tempo Normal
+538,1986,Group F,Fase de Grupos,POR,ENG,1x0,Tempo Normal
+628,1986,Group B,Fase de Grupos,PAR,IRQ,1x0,Tempo Normal
+517,1986,Group E,Fase de Grupos,DEN,SCO,1x0,Tempo Normal
+475,1986,Group C,Fase de Grupos,HUN,CAN,2x0,Tempo Normal
+377,1986,Group D,Fase de Grupos,BRA,ALG,1x0,Tempo Normal
+551,1986,Group D,Fase de Grupos,ESP,NIR,2x1,Tempo Normal
+701,1986,Group F,Fase de Grupos,POL,POR,1x0,Tempo Normal
+427,1986,Group B,Fase de Grupos,BEL,IRQ,2x1,Tempo Normal
+522,1986,Group E,Fase de Grupos,DEN,URU,6x1,Tempo Normal
+580,1986,Group E,Fase de Grupos,FRG,SCO,2x1,Tempo Normal
+567,1986,Group C,Fase de Grupos,FRA,HUN,3x0,Tempo Normal
+476,1986,Group C,Fase de Grupos,URS,CAN,2x0,Tempo Normal
+643,1986,Group A,Fase de Grupos,ITA,KOR,3x2,Tempo Normal
+389,1986,Group A,Fase de Grupos,ARG,BUL,2x0,Tempo Normal
+627,1986,Group B,Fase de Grupos,MEX,IRQ,1x0,Tempo Normal
+675,1986,Group F,Fase de Grupos,MAR,POR,3x1,Tempo Normal
+537,1986,Group F,Fase de Grupos,ENG,POL,3x0,Tempo Normal
+441,1986,Group D,Fase de Grupos,BRA,NIR,3x0,Tempo Normal
+378,1986,Group D,Fase de Grupos,ESP,ALG,3x0,Tempo Normal
+512,1986,Group E,Fase de Grupos,DEN,FRG,2x0,Tempo Normal
+432,1986,Round of 16,Mata-mata,BEL,URS,4x3,Prorrogação
+463,1986,Round of 16,Mata-mata,MEX,BUL,2x0,Tempo Normal
+398,1986,Round of 16,Mata-mata,ARG,URU,1x0,Tempo Normal
+444,1986,Round of 16,Mata-mata,BRA,POL,4x0,Tempo Normal
+568,1986,Round of 16,Mata-mata,FRA,ITA,2x0,Tempo Normal
+574,1986,Round of 16,Mata-mata,FRG,MAR,1x0,Tempo Normal
+536,1986,Round of 16,Mata-mata,ENG,PAR,3x0,Tempo Normal
+511,1986,Round of 16,Mata-mata,ESP,DEN,5x1,Tempo Normal
+440,1986,Quarter-finals,Mata-mata,FRA,BRA,1x1,Pênaltis (4-3)
+575,1986,Quarter-finals,Mata-mata,FRG,MEX,0x0,Pênaltis (4-1)
+421,1986,Quarter-finals,Mata-mata,BEL,ESP,1x1,Pênaltis (5-4)
+392,1986,Quarter-finals,Mata-mata,ARG,ENG,2x1,Tempo Normal
+564,1986,Semi-finals,Mata-mata,FRG,FRA,2x0,Tempo Normal
+388,1986,Semi-finals,Mata-mata,ARG,BEL,2x0,Tempo Normal
+422,1986,Match for third place,Mata-mata,FRA,BEL,4x2,Prorrogação
+393,1986,Final,Mata-mata,ARG,FRG,3x2,Tempo Normal
+26,1990,Group B,Fase de Grupos,CMR,ARG,1x0,Tempo Normal
+342,1990,Group B,Fase de Grupos,ROU,URS,2x0,Tempo Normal
+119,1990,Group D,Fase de Grupos,COL,UAE,2x0,Tempo Normal
+42,1990,Group A,Fase de Grupos,ITA,AUT,1x0,Tempo Normal
+355,1990,Group A,Fase de Grupos,TCH,USA,5x1,Tempo Normal
+75,1990,Group C,Fase de Grupos,BRA,SWE,2x1,Tempo Normal
+201,1990,Group D,Fase de Grupos,FRG,YUG,4x1,Tempo Normal
+127,1990,Group C,Fase de Grupos,CRC,SCO,1x0,Tempo Normal
+57,1990,Group E,Fase de Grupos,BEL,KOR,2x0,Tempo Normal
+30,1990,Group B,Fase de Grupos,ARG,URS,2x0,Tempo Normal
+108,1990,Group B,Fase de Grupos,CMR,ROU,2x1,Tempo Normal
+120,1990,Group D,Fase de Grupos,YUG,COL,1x0,Tempo Normal
+265,1990,Group A,Fase de Grupos,ITA,USA,1x0,Tempo Normal
+43,1990,Group A,Fase de Grupos,TCH,AUT,1x0,Tempo Normal
+198,1990,Group D,Fase de Grupos,FRG,UAE,5x1,Tempo Normal
+73,1990,Group C,Fase de Grupos,BRA,CRC,1x0,Tempo Normal
+348,1990,Group C,Fase de Grupos,SCO,SWE,2x1,Tempo Normal
+175,1990,Group E,Fase de Grupos,ESP,KOR,3x1,Tempo Normal
+66,1990,Group E,Fase de Grupos,BEL,URU,3x1,Tempo Normal
+111,1990,Group B,Fase de Grupos,URS,CMR,4x0,Tempo Normal
+364,1990,Group D,Fase de Grupos,YUG,UAE,4x1,Tempo Normal
+263,1990,Group A,Fase de Grupos,ITA,TCH,2x0,Tempo Normal
+48,1990,Group A,Fase de Grupos,AUT,USA,2x1,Tempo Normal
+74,1990,Group C,Fase de Grupos,BRA,SCO,1x0,Tempo Normal
+128,1990,Group C,Fase de Grupos,CRC,SWE,2x1,Tempo Normal
+290,1990,Group E,Fase de Grupos,URU,KOR,1x0,Tempo Normal
+56,1990,Group E,Fase de Grupos,ESP,BEL,2x1,Tempo Normal
+150,1990,Group F,Fase de Grupos,ENG,EGY,1x0,Tempo Normal
+102,1990,Round of 16,Mata-mata,CMR,COL,2x1,Prorrogação
+129,1990,Round of 16,Mata-mata,TCH,CRC,4x1,Tempo Normal
+25,1990,Round of 16,Mata-mata,ARG,BRA,1x0,Tempo Normal
+196,1990,Round of 16,Mata-mata,FRG,NED,2x1,Tempo Normal
+248,1990,Round of 16,Mata-mata,IRL,ROU,0x0,Pênaltis (5-4)
+264,1990,Round of 16,Mata-mata,ITA,URU,2x0,Tempo Normal
+181,1990,Round of 16,Mata-mata,YUG,ESP,2x1,Prorrogação
+55,1990,Round of 16,Mata-mata,ENG,BEL,1x0,Prorrogação
+31,1990,Quarter-finals,Mata-mata,ARG,YUG,0x0,Pênaltis (3-2)
+243,1990,Quarter-finals,Mata-mata,ITA,IRL,1x0,Tempo Normal
+197,1990,Quarter-finals,Mata-mata,FRG,TCH,1x0,Tempo Normal
+103,1990,Quarter-finals,Mata-mata,ENG,CMR,3x2,Prorrogação
+28,1990,Semi-finals,Mata-mata,ARG,ITA,1x1,Pênaltis (4-3)
+159,1990,Semi-finals,Mata-mata,FRG,ENG,1x1,Pênaltis (4-3)
+162,1990,Match for third place,Mata-mata,ITA,ENG,2x1,Tempo Normal
+27,1990,Final,Mata-mata,FRG,ARG,1x0,Tempo Normal
+3049,1994,Group C,Fase de Grupos,GER,BOL,1x0,Tempo Normal
+3052,1994,Group E,Fase de Grupos,IRL,ITA,1x0,Tempo Normal
+3053,1994,Group A,Fase de Grupos,ROU,COL,3x1,Tempo Normal
+3054,1994,Group F,Fase de Grupos,BEL,MAR,1x0,Tempo Normal
+3055,1994,Group E,Fase de Grupos,NOR,MEX,1x0,Tempo Normal
+3058,1994,Group F,Fase de Grupos,NED,KSA,2x1,Tempo Normal
+3057,1994,Group B,Fase de Grupos,BRA,RUS,2x0,Tempo Normal
+3059,1994,Group D,Fase de Grupos,ARG,GRE,4x0,Tempo Normal
+3061,1994,Group D,Fase de Grupos,NGA,BUL,3x0,Tempo Normal
+3062,1994,Group A,Fase de Grupos,SUI,ROU,4x1,Tempo Normal
+3063,1994,Group A,Fase de Grupos,USA,COL,2x1,Tempo Normal
+3064,1994,Group E,Fase de Grupos,ITA,NOR,1x0,Tempo Normal
+3066,1994,Group E,Fase de Grupos,MEX,IRL,2x1,Tempo Normal
+3068,1994,Group B,Fase de Grupos,SWE,RUS,3x1,Tempo Normal
+3067,1994,Group B,Fase de Grupos,BRA,CMR,3x0,Tempo Normal
+3069,1994,Group F,Fase de Grupos,BEL,NED,1x0,Tempo Normal
+3070,1994,Group F,Fase de Grupos,KSA,MAR,2x1,Tempo Normal
+3071,1994,Group D,Fase de Grupos,ARG,NGA,2x1,Tempo Normal
+3072,1994,Group D,Fase de Grupos,BUL,GRE,4x0,Tempo Normal
+3073,1994,Group A,Fase de Grupos,ROU,USA,1x0,Tempo Normal
+3074,1994,Group A,Fase de Grupos,COL,SUI,2x0,Tempo Normal
+3076,1994,Group C,Fase de Grupos,GER,KOR,3x2,Tempo Normal
+3075,1994,Group C,Fase de Grupos,ESP,BOL,3x1,Tempo Normal
+3079,1994,Group B,Fase de Grupos,RUS,CMR,6x1,Tempo Normal
+3081,1994,Group F,Fase de Grupos,NED,MAR,2x1,Tempo Normal
+3082,1994,Group F,Fase de Grupos,KSA,BEL,1x0,Tempo Normal
+3083,1994,Group D,Fase de Grupos,NGA,GRE,2x0,Tempo Normal
+3084,1994,Group D,Fase de Grupos,BUL,ARG,2x0,Tempo Normal
+3085,1994,Round of 16,Mata-mata,GER,BEL,3x2,Tempo Normal
+3086,1994,Round of 16,Mata-mata,ESP,SUI,3x0,Tempo Normal
+3087,1994,Round of 16,Mata-mata,SWE,KSA,3x1,Tempo Normal
+3088,1994,Round of 16,Mata-mata,ROU,ARG,3x2,Tempo Normal
+3089,1994,Round of 16,Mata-mata,NED,IRL,2x0,Tempo Normal
+3090,1994,Round of 16,Mata-mata,BRA,USA,1x0,Tempo Normal
+3091,1994,Round of 16,Mata-mata,ITA,NGA,2x1,Prorrogação
+3092,1994,Round of 16,Mata-mata,BUL,MEX,1x1,Pênaltis (3-1)
+3097,1994,Quarter-finals,Mata-mata,ITA,ESP,2x1,Tempo Normal
+3098,1994,Quarter-finals,Mata-mata,BRA,NED,3x2,Tempo Normal
+3096,1994,Quarter-finals,Mata-mata,BUL,GER,2x1,Tempo Normal
+3095,1994,Quarter-finals,Mata-mata,SWE,ROU,2x2,Pênaltis (5-4)
+3100,1994,Semi-finals,Mata-mata,ITA,BUL,2x1,Tempo Normal
+3099,1994,Semi-finals,Mata-mata,BRA,SWE,1x0,Tempo Normal
+3103,1994,Match for third place,Mata-mata,SWE,BUL,4x0,Tempo Normal
+3104,1994,Final,Mata-mata,BRA,ITA,0x0,Pênaltis (3-2)
+4000,1998,Group A,Fase de Grupos,BRA,SCO,2x1,Tempo Normal
+8729,1998,Group C,Fase de Grupos,DEN,KSA,1x0,Tempo Normal
+8730,1998,Group C,Fase de Grupos,FRA,RSA,3x0,Tempo Normal
+8731,1998,Group D,Fase de Grupos,NGA,ESP,3x2,Tempo Normal
+8732,1998,Group E,Fase de Grupos,MEX,KOR,3x1,Tempo Normal
+8734,1998,Group H,Fase de Grupos,ARG,JPN,1x0,Tempo Normal
+8735,1998,Group F,Fase de Grupos,YUG,IRN,1x0,Tempo Normal
+8736,1998,Group H,Fase de Grupos,CRO,JAM,3x1,Tempo Normal
+8740,1998,Group G,Fase de Grupos,ENG,TUN,2x0,Tempo Normal
+8739,1998,Group G,Fase de Grupos,ROU,COL,1x0,Tempo Normal
+8738,1998,Group F,Fase de Grupos,GER,USA,2x0,Tempo Normal
+8742,1998,Group A,Fase de Grupos,BRA,MAR,3x0,Tempo Normal
+8744,1998,Group B,Fase de Grupos,ITA,CMR,3x0,Tempo Normal
+8745,1998,Group C,Fase de Grupos,FRA,KSA,4x0,Tempo Normal
+8747,1998,Group D,Fase de Grupos,NGA,BUL,1x0,Tempo Normal
+8751,1998,Group H,Fase de Grupos,CRO,JPN,1x0,Tempo Normal
+8749,1998,Group E,Fase de Grupos,NED,KOR,5x0,Tempo Normal
+8752,1998,Group H,Fase de Grupos,ARG,JAM,5x0,Tempo Normal
+8754,1998,Group F,Fase de Grupos,IRN,USA,2x1,Tempo Normal
+8755,1998,Group G,Fase de Grupos,COL,TUN,1x0,Tempo Normal
+8756,1998,Group G,Fase de Grupos,ROU,ENG,2x1,Tempo Normal
+8757,1998,Group B,Fase de Grupos,ITA,AUT,2x1,Tempo Normal
+8758,1998,Group A,Fase de Grupos,MAR,SCO,3x0,Tempo Normal
+8759,1998,Group A,Fase de Grupos,NOR,BRA,2x1,Tempo Normal
+8762,1998,Group C,Fase de Grupos,FRA,DEN,2x1,Tempo Normal
+8761,1998,Group D,Fase de Grupos,ESP,BUL,6x1,Tempo Normal
+8763,1998,Group D,Fase de Grupos,PAR,NGA,3x1,Tempo Normal
+8767,1998,Group F,Fase de Grupos,GER,IRN,2x0,Tempo Normal
+8768,1998,Group F,Fase de Grupos,YUG,USA,1x0,Tempo Normal
+8771,1998,Group H,Fase de Grupos,JAM,JPN,2x1,Tempo Normal
+8772,1998,Group H,Fase de Grupos,ARG,CRO,1x0,Tempo Normal
+8770,1998,Group G,Fase de Grupos,ENG,COL,2x0,Tempo Normal
+8774,1998,Round of 16,Mata-mata,ITA,NOR,1x0,Tempo Normal
+8773,1998,Round of 16,Mata-mata,BRA,CHI,4x1,Tempo Normal
+8776,1998,Round of 16,Mata-mata,FRA,PAR,1x0,Prorrogação
+8775,1998,Round of 16,Mata-mata,DEN,NGA,4x1,Tempo Normal
+8777,1998,Round of 16,Mata-mata,GER,MEX,2x1,Tempo Normal
+8778,1998,Round of 16,Mata-mata,NED,YUG,2x1,Tempo Normal
+8780,1998,Round of 16,Mata-mata,CRO,ROU,1x0,Tempo Normal
+8779,1998,Round of 16,Mata-mata,ARG,ENG,2x2,Pênaltis (4-3)
+8781,1998,Quarter-finals,Mata-mata,FRA,ITA,0x0,Pênaltis (4-3)
+8782,1998,Quarter-finals,Mata-mata,BRA,DEN,3x2,Tempo Normal
+8784,1998,Quarter-finals,Mata-mata,NED,ARG,2x1,Tempo Normal
+8783,1998,Quarter-finals,Mata-mata,CRO,GER,3x0,Tempo Normal
+8785,1998,Semi-finals,Mata-mata,BRA,NED,1x1,Pênaltis (4-2)
+8786,1998,Semi-finals,Mata-mata,FRA,CRO,2x1,Tempo Normal
+8787,1998,Match for third place,Mata-mata,CRO,NED,2x1,Tempo Normal
+8788,1998,Final,Mata-mata,FRA,BRA,3x0,Tempo Normal
+43950001,2002,Group A,Fase de Grupos,SEN,FRA,1x0,Tempo Normal
+43950003,2002,Group A,Fase de Grupos,DEN,URU,2x1,Tempo Normal
+43950004,2002,Group E,Fase de Grupos,GER,KSA,8x0,Tempo Normal
+43950007,2002,Group F,Fase de Grupos,ARG,NGA,1x0,Tempo Normal
+43950008,2002,Group B,Fase de Grupos,ESP,SVN,3x1,Tempo Normal
+43950010,2002,Group C,Fase de Grupos,BRA,TUR,2x1,Tempo Normal
+43950011,2002,Group G,Fase de Grupos,ITA,ECU,2x0,Tempo Normal
+43950009,2002,Group G,Fase de Grupos,MEX,CRO,1x0,Tempo Normal
+43950012,2002,Group C,Fase de Grupos,CRC,CHN,2x0,Tempo Normal
+43950014,2002,Group D,Fase de Grupos,KOR,POL,2x0,Tempo Normal
+43950015,2002,Group H,Fase de Grupos,RUS,TUN,2x0,Tempo Normal
+43950016,2002,Group D,Fase de Grupos,USA,POR,3x2,Tempo Normal
+43950019,2002,Group E,Fase de Grupos,CMR,KSA,1x0,Tempo Normal
+43950021,2002,Group F,Fase de Grupos,SWE,NGA,2x1,Tempo Normal
+43950023,2002,Group F,Fase de Grupos,ENG,ARG,1x0,Tempo Normal
+43950022,2002,Group B,Fase de Grupos,ESP,PAR,3x1,Tempo Normal
+43950024,2002,Group B,Fase de Grupos,RSA,SVN,1x0,Tempo Normal
+43950026,2002,Group C,Fase de Grupos,BRA,CHN,4x0,Tempo Normal
+43950025,2002,Group G,Fase de Grupos,CRO,ITA,2x1,Tempo Normal
+43950029,2002,Group H,Fase de Grupos,JPN,RUS,1x0,Tempo Normal
+43950027,2002,Group G,Fase de Grupos,MEX,ECU,2x1,Tempo Normal
+43950032,2002,Group D,Fase de Grupos,POR,POL,4x0,Tempo Normal
+43950033,2002,Group A,Fase de Grupos,DEN,FRA,2x0,Tempo Normal
+43950036,2002,Group E,Fase de Grupos,IRL,KSA,3x0,Tempo Normal
+43950035,2002,Group E,Fase de Grupos,GER,CMR,2x0,Tempo Normal
+43950040,2002,Group B,Fase de Grupos,PAR,SVN,3x1,Tempo Normal
+43950039,2002,Group B,Fase de Grupos,ESP,RSA,3x2,Tempo Normal
+43950041,2002,Group C,Fase de Grupos,BRA,CRC,5x2,Tempo Normal
+43950042,2002,Group C,Fase de Grupos,TUR,CHN,3x0,Tempo Normal
+43950044,2002,Group G,Fase de Grupos,ECU,CRO,1x0,Tempo Normal
+43950045,2002,Group H,Fase de Grupos,JPN,TUN,2x0,Tempo Normal
+43950047,2002,Group D,Fase de Grupos,KOR,POR,1x0,Tempo Normal
+43950048,2002,Group D,Fase de Grupos,POL,USA,3x1,Tempo Normal
+43950046,2002,Group H,Fase de Grupos,BEL,RUS,3x2,Tempo Normal
+43950050,2002,Round of 16,Mata-mata,ENG,DEN,3x0,Tempo Normal
+43950049,2002,Round of 16,Mata-mata,GER,PAR,1x0,Tempo Normal
+43950052,2002,Round of 16,Mata-mata,ESP,IRL,1x1,Pênaltis (3-2)
+43950051,2002,Round of 16,Mata-mata,SEN,SWE,2x1,Tempo Normal
+43950054,2002,Round of 16,Mata-mata,BRA,BEL,2x0,Tempo Normal
+43950053,2002,Round of 16,Mata-mata,USA,MEX,2x0,Tempo Normal
+43950055,2002,Round of 16,Mata-mata,TUR,JPN,1x0,Tempo Normal
+43950056,2002,Round of 16,Mata-mata,KOR,ITA,2x1,Tempo Normal
+43950057,2002,Quarter-finals,Mata-mata,BRA,ENG,2x1,Tempo Normal
+43950058,2002,Quarter-finals,Mata-mata,GER,USA,1x0,Tempo Normal
+43950060,2002,Quarter-finals,Mata-mata,TUR,SEN,1x0,Tempo Normal
+43950059,2002,Quarter-finals,Mata-mata,KOR,ESP,0x0,Pênaltis (5-3)
+43950061,2002,Semi-finals,Mata-mata,GER,KOR,1x0,Tempo Normal
+43950062,2002,Semi-finals,Mata-mata,BRA,TUR,1x0,Tempo Normal
+43950063,2002,Third place,Mata-mata,TUR,KOR,3x2,Tempo Normal
+43950064,2002,Final,Mata-mata,BRA,GER,2x0,Tempo Normal
+97410001,2006,Group A,Fase de Grupos,GER,CRC,4x2,Tempo Normal
+97410002,2006,Group A,Fase de Grupos,ECU,POL,2x0,Tempo Normal
+97410003,2006,Group B,Fase de Grupos,ENG,PAR,1x0,Tempo Normal
+97410005,2006,Group C,Fase de Grupos,ARG,CIV,2x1,Tempo Normal
+97410006,2006,Group C,Fase de Grupos,NED,SCG,1x0,Tempo Normal
+97410007,2006,Group D,Fase de Grupos,MEX,IRN,3x1,Tempo Normal
+97410008,2006,Group D,Fase de Grupos,POR,ANG,1x0,Tempo Normal
+97410012,2006,Group F,Fase de Grupos,AUS,JPN,3x1,Tempo Normal
+97410010,2006,Group E,Fase de Grupos,CZE,USA,3x0,Tempo Normal
+97410009,2006,Group E,Fase de Grupos,ITA,GHA,2x0,Tempo Normal
+97410014,2006,Group G,Fase de Grupos,KOR,TOG,2x1,Tempo Normal
+97410011,2006,Group F,Fase de Grupos,BRA,CRO,1x0,Tempo Normal
+97410015,2006,Group H,Fase de Grupos,ESP,UKR,4x0,Tempo Normal
+97410017,2006,Group A,Fase de Grupos,GER,POL,1x0,Tempo Normal
+97410018,2006,Group A,Fase de Grupos,ECU,CRC,3x0,Tempo Normal
+97410019,2006,Group B,Fase de Grupos,ENG,TRI,2x0,Tempo Normal
+97410020,2006,Group B,Fase de Grupos,SWE,PAR,1x0,Tempo Normal
+97410021,2006,Group C,Fase de Grupos,ARG,SCG,6x0,Tempo Normal
+97410022,2006,Group C,Fase de Grupos,NED,CIV,2x1,Tempo Normal
+97410024,2006,Group D,Fase de Grupos,POR,IRN,2x0,Tempo Normal
+97410026,2006,Group E,Fase de Grupos,GHA,CZE,2x0,Tempo Normal
+97410027,2006,Group F,Fase de Grupos,BRA,AUS,2x0,Tempo Normal
+97410030,2006,Group G,Fase de Grupos,SUI,TOG,2x0,Tempo Normal
+97410032,2006,Group H,Fase de Grupos,UKR,KSA,4x0,Tempo Normal
+97410031,2006,Group H,Fase de Grupos,ESP,TUN,3x1,Tempo Normal
+97410033,2006,Group A,Fase de Grupos,GER,ECU,3x0,Tempo Normal
+97410034,2006,Group A,Fase de Grupos,POL,CRC,2x1,Tempo Normal
+97410036,2006,Group B,Fase de Grupos,PAR,TRI,2x0,Tempo Normal
+97410039,2006,Group D,Fase de Grupos,POR,MEX,2x1,Tempo Normal
+97410038,2006,Group C,Fase de Grupos,CIV,SCG,3x2,Tempo Normal
+97410041,2006,Group E,Fase de Grupos,ITA,CZE,2x0,Tempo Normal
+97410042,2006,Group E,Fase de Grupos,GHA,USA,2x1,Tempo Normal
+97410043,2006,Group F,Fase de Grupos,BRA,JPN,4x1,Tempo Normal
+97410048,2006,Group H,Fase de Grupos,UKR,TUN,1x0,Tempo Normal
+97410047,2006,Group H,Fase de Grupos,ESP,KSA,1x0,Tempo Normal
+97410045,2006,Group G,Fase de Grupos,FRA,TOG,2x0,Tempo Normal
+97410046,2006,Group G,Fase de Grupos,SUI,KOR,2x0,Tempo Normal
+97410049,2006,Round of 16,Mata-mata,GER,SWE,2x0,Tempo Normal
+97410050,2006,Round of 16,Mata-mata,ARG,MEX,2x1,Prorrogação
+97410051,2006,Round of 16,Mata-mata,ENG,ECU,1x0,Tempo Normal
+97410052,2006,Round of 16,Mata-mata,POR,NED,1x0,Tempo Normal
+97410053,2006,Round of 16,Mata-mata,ITA,AUS,1x0,Tempo Normal
+97410054,2006,Round of 16,Mata-mata,UKR,SUI,0x0,Pênaltis (3-0)
+97410055,2006,Round of 16,Mata-mata,BRA,GHA,3x0,Tempo Normal
+97410056,2006,Round of 16,Mata-mata,FRA,ESP,3x1,Tempo Normal
+97410057,2006,Quarter-finals,Mata-mata,GER,ARG,1x1,Pênaltis (4-2)
+97410058,2006,Quarter-finals,Mata-mata,ITA,UKR,3x0,Tempo Normal
+97410059,2006,Quarter-finals,Mata-mata,POR,ENG,0x0,Pênaltis (3-1)
+97410060,2006,Quarter-finals,Mata-mata,FRA,BRA,1x0,Tempo Normal
+97410061,2006,Semi-finals,Mata-mata,ITA,GER,2x0,Prorrogação
+97410062,2006,Semi-finals,Mata-mata,FRA,POR,1x0,Tempo Normal
+97410063,2006,Third place,Mata-mata,GER,POR,3x1,Tempo Normal
+97410064,2006,Final,Mata-mata,ITA,FRA,1x1,Pênaltis (5-3)
+300061459,2010,Group B,Fase de Grupos,KOR,GRE,2x0,Tempo Normal
+300061460,2010,Group B,Fase de Grupos,ARG,NGA,1x0,Tempo Normal
+300061465,2010,Group C,Fase de Grupos,SVN,ALG,1x0,Tempo Normal
+300061471,2010,Group D,Fase de Grupos,GHA,SRB,1x0,Tempo Normal
+300111116,2010,Group D,Fase de Grupos,GER,AUS,4x0,Tempo Normal
+300061478,2010,Group E,Fase de Grupos,NED,DEN,2x0,Tempo Normal
+300061477,2010,Group E,Fase de Grupos,JPN,CMR,1x0,Tempo Normal
+300061490,2010,Group G,Fase de Grupos,BRA,PRK,2x1,Tempo Normal
+300061495,2010,Group H,Fase de Grupos,CHI,HON,1x0,Tempo Normal
+300111112,2010,Group H,Fase de Grupos,SUI,ESP,1x0,Tempo Normal
+300061452,2010,Group A,Fase de Grupos,URU,RSA,3x0,Tempo Normal
+300061458,2010,Group B,Fase de Grupos,ARG,KOR,4x1,Tempo Normal
+300061457,2010,Group B,Fase de Grupos,GRE,NGA,2x1,Tempo Normal
+300061451,2010,Group A,Fase de Grupos,MEX,FRA,2x0,Tempo Normal
+300061470,2010,Group D,Fase de Grupos,SRB,GER,1x0,Tempo Normal
+300111117,2010,Group E,Fase de Grupos,NED,JPN,1x0,Tempo Normal
+300061475,2010,Group E,Fase de Grupos,DEN,CMR,2x1,Tempo Normal
+300061481,2010,Group F,Fase de Grupos,PAR,SVK,2x0,Tempo Normal
+300061488,2010,Group G,Fase de Grupos,BRA,CIV,3x1,Tempo Normal
+300061487,2010,Group G,Fase de Grupos,POR,PRK,7x0,Tempo Normal
+300061493,2010,Group H,Fase de Grupos,CHI,SUI,1x0,Tempo Normal
+300061494,2010,Group H,Fase de Grupos,ESP,HON,2x0,Tempo Normal
+300061450,2010,Group A,Fase de Grupos,URU,MEX,1x0,Tempo Normal
+300061449,2010,Group A,Fase de Grupos,RSA,FRA,2x1,Tempo Normal
+300061455,2010,Group B,Fase de Grupos,ARG,GRE,2x0,Tempo Normal
+300061462,2010,Group C,Fase de Grupos,ENG,SVN,1x0,Tempo Normal
+300061461,2010,Group C,Fase de Grupos,USA,ALG,1x0,Tempo Normal
+300061468,2010,Group D,Fase de Grupos,GER,GHA,1x0,Tempo Normal
+300061467,2010,Group D,Fase de Grupos,AUS,SRB,2x1,Tempo Normal
+300061480,2010,Group F,Fase de Grupos,SVK,ITA,3x2,Tempo Normal
+300061474,2010,Group E,Fase de Grupos,JPN,DEN,3x1,Tempo Normal
+300061473,2010,Group E,Fase de Grupos,NED,CMR,2x1,Tempo Normal
+300061486,2010,Group G,Fase de Grupos,CIV,PRK,3x0,Tempo Normal
+300061491,2010,Group H,Fase de Grupos,ESP,CHI,2x1,Tempo Normal
+300061504,2010,Round of 16,Mata-mata,URU,KOR,2x1,Tempo Normal
+300061503,2010,Round of 16,Mata-mata,GHA,USA,2x1,Prorrogação
+300061501,2010,Round of 16,Mata-mata,GER,ENG,4x1,Tempo Normal
+300061502,2010,Round of 16,Mata-mata,ARG,MEX,3x1,Tempo Normal
+300111113,2010,Round of 16,Mata-mata,NED,SVK,2x1,Tempo Normal
+300061500,2010,Round of 16,Mata-mata,BRA,CHI,3x0,Tempo Normal
+300061497,2010,Round of 16,Mata-mata,PAR,JPN,0x0,Pênaltis (5-3)
+300061498,2010,Round of 16,Mata-mata,ESP,POR,1x0,Tempo Normal
+300061507,2010,Quarter-finals,Mata-mata,NED,BRA,2x1,Tempo Normal
+300061508,2010,Quarter-finals,Mata-mata,URU,GHA,1x1,Pênaltis (4-2)
+300061505,2010,Quarter-finals,Mata-mata,GER,ARG,4x0,Tempo Normal
+300061506,2010,Quarter-finals,Mata-mata,ESP,PAR,1x0,Tempo Normal
+300061512,2010,Semi-finals,Mata-mata,NED,URU,3x2,Tempo Normal
+300111114,2010,Semi-finals,Mata-mata,ESP,GER,1x0,Tempo Normal
+300061510,2010,Match for third place,Mata-mata,GER,URU,3x2,Tempo Normal
+300061509,2010,Final,Mata-mata,ESP,NED,1x0,Prorrogação
+300186456,2014,Group A,Fase de Grupos,BRA,CRO,3x1,Tempo Normal
+300186492,2014,Group A,Fase de Grupos,MEX,CMR,1x0,Tempo Normal
+300186510,2014,Group B,Fase de Grupos,NED,ESP,5x1,Tempo Normal
+300186473,2014,Group B,Fase de Grupos,CHI,AUS,3x1,Tempo Normal
+300186471,2014,Group C,Fase de Grupos,COL,GRE,3x0,Tempo Normal
+300186489,2014,Group D,Fase de Grupos,CRC,URU,3x1,Tempo Normal
+300186513,2014,Group D,Fase de Grupos,ITA,ENG,2x1,Tempo Normal
+300186507,2014,Group C,Fase de Grupos,CIV,JPN,2x1,Tempo Normal
+300186494,2014,Group E,Fase de Grupos,SUI,ECU,2x1,Tempo Normal
+300186496,2014,Group E,Fase de Grupos,FRA,HON,3x0,Tempo Normal
+300186477,2014,Group F,Fase de Grupos,ARG,BIH,2x1,Tempo Normal
+300186475,2014,Group G,Fase de Grupos,GER,POR,4x0,Tempo Normal
+300186512,2014,Group G,Fase de Grupos,USA,GHA,2x1,Tempo Normal
+300186479,2014,Group H,Fase de Grupos,BEL,ALG,2x1,Tempo Normal
+300186478,2014,Group B,Fase de Grupos,NED,AUS,3x2,Tempo Normal
+300186498,2014,Group B,Fase de Grupos,CHI,ESP,2x0,Tempo Normal
+300186453,2014,Group A,Fase de Grupos,CRO,CMR,4x0,Tempo Normal
+300186468,2014,Group C,Fase de Grupos,COL,CIV,2x1,Tempo Normal
+300186486,2014,Group D,Fase de Grupos,URU,ENG,2x1,Tempo Normal
+300186500,2014,Group D,Fase de Grupos,CRC,ITA,1x0,Tempo Normal
+300186514,2014,Group E,Fase de Grupos,FRA,SUI,5x2,Tempo Normal
+300186463,2014,Group E,Fase de Grupos,ECU,HON,2x1,Tempo Normal
+300186466,2014,Group F,Fase de Grupos,ARG,IRN,1x0,Tempo Normal
+300186511,2014,Group F,Fase de Grupos,NGA,BIH,1x0,Tempo Normal
+300186481,2014,Group H,Fase de Grupos,BEL,RUS,1x0,Tempo Normal
+300186495,2014,Group H,Fase de Grupos,ALG,KOR,4x2,Tempo Normal
+300186467,2014,Group B,Fase de Grupos,ESP,AUS,3x0,Tempo Normal
+300186470,2014,Group B,Fase de Grupos,NED,CHI,2x0,Tempo Normal
+300186472,2014,Group A,Fase de Grupos,BRA,CMR,4x1,Tempo Normal
+300186452,2014,Group A,Fase de Grupos,MEX,CRO,3x1,Tempo Normal
+300186465,2014,Group D,Fase de Grupos,URU,ITA,1x0,Tempo Normal
+300186457,2014,Group C,Fase de Grupos,COL,JPN,4x1,Tempo Normal
+300186455,2014,Group C,Fase de Grupos,GRE,CIV,2x1,Tempo Normal
+300186458,2014,Group F,Fase de Grupos,ARG,NGA,3x2,Tempo Normal
+300186464,2014,Group F,Fase de Grupos,BIH,IRN,3x1,Tempo Normal
+300186482,2014,Group E,Fase de Grupos,SUI,HON,3x0,Tempo Normal
+300186469,2014,Group G,Fase de Grupos,GER,USA,1x0,Tempo Normal
+300186476,2014,Group G,Fase de Grupos,POR,GHA,2x1,Tempo Normal
+300186480,2014,Group H,Fase de Grupos,BEL,KOR,1x0,Tempo Normal
+300186487,2014,Round of 16,Mata-mata,BRA,CHI,1x1,Pênaltis (3-2)
+300186491,2014,Round of 16,Mata-mata,COL,URU,2x0,Tempo Normal
+300186462,2014,Round of 16,Mata-mata,FRA,NGA,2x0,Tempo Normal
+300186460,2014,Round of 16,Mata-mata,GER,ALG,2x1,Prorrogação
+300186461,2014,Quarter-finals,Mata-mata,BRA,COL,2x1,Tempo Normal
+300186485,2014,Quarter-finals,Mata-mata,GER,FRA,1x0,Tempo Normal
+300186474,2014,Semi-finals,Mata-mata,GER,BRA,7x1,Tempo Normal
+300186502,2014,Play-off for third place,Mata-mata,NED,BRA,3x0,Tempo Normal
+300186501,2014,Final,Mata-mata,GER,ARG,1x0,Prorrogação
+300186490,2014,Semi-finals,Mata-mata,ARG,NED,0x0,Pênaltis (4-2)
+300186488,2014,Quarter-finals,Mata-mata,NED,CRC,0x0,Pênaltis (4-3)
+300186504,2014,Quarter-finals,Mata-mata,ARG,BEL,1x0,Tempo Normal
+300186508,2014,Round of 16,Mata-mata,NED,MEX,2x1,Tempo Normal
+300186459,2014,Round of 16,Mata-mata,CRC,GRE,1x1,Pênaltis (5-3)
+300186503,2014,Round of 16,Mata-mata,ARG,SUI,1x0,Prorrogação
+300186497,2014,Round of 16,Mata-mata,BEL,USA,2x1,Prorrogação

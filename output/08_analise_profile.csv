@@ -1,0 +1,3 @@
+cenario,resultado,operadorEntrada,totalDbHits
+Com índice (Selecao.nome),104,NodeIndexSeek@neo4j,314
+Sem índice (Partida.arbitro),6,NodeByLabelScan@neo4j,1673
